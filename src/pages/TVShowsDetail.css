@@ -1,0 +1,71 @@
+.tvshow-detail {
+  padding: 2rem 0;
+}
+
+.tvshow-header {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.tvshow-header img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.tvshow-meta h1 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.meta-info {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  color: var(--gray);
+}
+
+.meta-info .rating {
+  color: var(--secondary);
+  font-weight: bold;
+}
+
+.genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.genre-tag {
+  background: var(--light);
+  color: var(--primary);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.tvshow-summary {
+  line-height: 1.6;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tvshow-summary p {
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .tvshow-header {
+    grid-template-columns: 1fr;
+  }
+  
+  .tvshow-header img {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
